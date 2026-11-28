@@ -16,6 +16,11 @@
     },
     {
         "role": "admin",
+        "name": "pixelfactorial",
+        "link": "https://www.youtube.com/@BtonyRL"
+    },
+    {
+        "role": "admin",
         "name": "Something",
         "link": "https://www.youtube.com/@Something_iguess"
     },
