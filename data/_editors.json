@@ -15,6 +15,16 @@
         "link": "https://www.youtube.com/@BtonyRL"
     },
     {
+        "role": "admin",
+        "name": "CoffeeChips",
+        "link": "https://www.youtube.com/@CoffeeChips",
+    },
+    {
+        "role": "helper",
+        "name": "Aut0Plays",
+        "link": "https://www.youtube.com/@Aut0Plays",
+    },
+    {
         "role": "dev",
         "name": "Prometheus",
         "link": "https://www.youtube.com/@Prometheus_Alt"
