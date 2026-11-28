@@ -16,6 +16,11 @@
     },
     {
         "role": "admin",
+        "name": "Something",
+        "link": "https://www.youtube.com/@Something_iguess"
+    },
+    {
+        "role": "admin",
         "name": "CoffeeChips",
         "link": "https://www.youtube.com/@CoffeeChips"
     },
