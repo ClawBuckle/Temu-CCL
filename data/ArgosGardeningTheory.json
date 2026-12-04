@@ -9,5 +9,11 @@
     "fps": "CBS",
     "CBF": "NOPE CBS ONLY",
     "records": [
+        {
+            "user": "habibikitty",
+            "link": "https://www.youtube.com/watch?v=mMtHHkbog3w",
+            "hz": "CBS",
+            "percent": 100
+        }
     ]
 }
