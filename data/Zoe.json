@@ -9,5 +9,11 @@
     "fps": "240",
     "CBF": "Allowed",
     "records": [
+        {
+            "user": "habibikitty",
+            "link": "https://www.youtube.com/watch?v=mMtHHkbog3w",
+            "hz": 240,
+            "percent": 100
+        }
     ]
 }
